@@ -556,3 +556,25 @@ __Process on the wiki?__. It looks like one option would be to have the document
 __Ugh__. Okay this process shit is turning out haaaaard. Hard. Hooboy it's turning out hard. I could clone the wiki to tankses/ the folder and then .gitignore it... that would keep things together locally for me. Then I'd edit the wiki and commit/push that to update the wiki online. That would be a perfectly reasonable way to track the process writing thing and it would keep things fairly clean.
 
 __Images?__ The screenshots etc. elude me. They need to go into the repo if they're going to form a part of the overall project, but they can't be in the wiki as far as I can tell? ..... oh looks like if you're editing locally you can just have an images folder in there and even reference those images with a standard relative link... so that might be the solution to that aspect? (I'm still so poor at images and that's not an objective of this particular approach so I won't worry tooooooo hard. But I think I'm going to go with this wiki version. Which means I'm just about to create some havoc in my repo... wish me luck.
+
+# 2018-01-05 10:11, in which the transition to the wiki worked okay but I continue to think about the implications for The Method longer term and just the current state of things
+
+__Documentation as wiki__
+
+Okay so I now have a folder called `tankses.wiki` in my `tankses` repository which contains the wiki repository. The main repository ignores it and when switching branches it leaves it alone, so it's stable no matter what branch I'm in. That is the solution to the core problem of the weird truncated branch versions of process documentation and allows a more fluid approach to documentation that doesn't rely on me switching back to master every time (and therefore kind of thinking about process as a 'master' concern?).
+
+The downside as above is that now the process is detached from the main sequence of commits in the main repository. I don't know for sure whether that's a problem for interpreting the project, but I think it's worth just following through to see how it feels. The big issue, if it is one, is that the process is no longer associated with a particular state of the codebase. So you can't switch to a specific process commit _and_ then be able to see the state of the actual project itself at the time of writing. To do that you'd have to be reading the process, become curious about the state of the project, and then go find the commit that corresponds to that moment in time (presumably the commit directly before it).
+
+To the extent we're talking about writing an app over the top of all this it would be possible to merge the two repositories' outputs after the fact with the API. Though it's also true that this vaguely begins to feel like its leaning too heavily on the GitHub wiki approach? BUT on the other hand because the wiki repo is just a flat folder of named files, they're pretty independent as well (unless you start throwing around internal wiki style links to other files which I don't yet forsee doing? And again you could account for this in a higher level system for interpreting these projects. Obviously you'd like something super agnostic... but at a certain point you _can't_ do that because you can't just interpret completely arbitrary process files? At the very least the wiki files are plain text, which I think is key.
+
+That tool is not going to be easy to make. But I don't think separating process journaling from the main repo is necessarily a bad thing. That's my final answer.
+
+__The project "in general"__
+
+After yesterday's work on Shadows Only and Walk Into the Light I feel better about things. At a minimum I think it's starting to be interesting enough that I can see how we'll have interesting conversations in CART 415 and I can see that there's an ability with Unity to rapidly create little scenarios and configurations that point to larger ideas (e.g. for the rough prototype(s) week) and then to polish them into something closer to what you want (the second week) and then to make them releasable (the final project weeks).
+
+I'm less certain about asking teams to make multiple prototypes? But it seems like the best way to make it fair? But perhaps not. Perhaps not. Plus if I let them pursue one it might be super slick and cool, and I don't want them to lose that opportunity. Here I am, musing about course design in public. Mistake? Nah.
+
+__Okay__
+
+I'm going to go write some design shit in the design shit area.
