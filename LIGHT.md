@@ -2,33 +2,66 @@
 
 This is a design journal/working space for games in __TANKS!ES: Light__. The idea will be for it to serve as a design reflection journal (at the bottom, chronologically from top to down), and then also as a specifications/TODO area where I can write about the individual variations and what they need in order to be actually implemented. I think this makes sense. If it does, I'll do something else.
 
+---
 
 # Actual games to develop
 
+---
 
 # Experiments
 
 ## To do
 
-- _Reflections_
 - _Refractions_
-- _The Fog of War_
-- _No Light, Just a UI and Particle Effects_
 - _Silent Hill_
 - _A Little Privacy Please_
 - _Dancing the Moonlight_
-- _Vampire Tank_
-- _In Memorium_
+- _In Memoriam_
 - _The Lion Tamer_
 
 ## Tried
 
+- ~~_The Fog of War_~~
+
+Underwhelming on first approximation, but also aesthetically quite beautiful. May make more sense as a layer in some other thing, notably in _Silent Hill_ which has that concept pretty strongly.
+
+- ~~_No Light, Just a UI and Particle Effects_~~
+
+Actually kind of satisfying. Some decisions to make around whether the meshes are left visible or not, and of course whether the overall environment is left visible? I guess there's an argument to make for the idea that it's the UI that casts the light specifically? (Approximate with a coloured point light according to the colour of the health bar perhaps? What about the arrow?) I qutie like that conceptually... might be more possible to navigate the terrain? Alternative is _no_ obstacles which may be quite underwhelming?
+
+- ~~_Reflections_~~
+
+I put a water level in and it looks pretty with things half underwater and the tanks roaming through. But also not especially interesting and also doesn't feel much of a connection to _light_ specifically. Might be possible to use this some way? Even the concept of playing the game in its reflection isn't actually _that_ interesting?
+
+- ~~_Vampire Tank_~~
+
+Most recently implemented. Works mechanically so I can at the very least pursue the idea from here. A tank that knows when it's illuminated by the sun. Go from there. Whether it's a horror affair about a vampire tank, whether it's to do with the _Silent Hill_ level somehow, whether it's about getting a tan, being a cat looking for a sun patch, or something else? Could fold into the sex game too - have to find shadows to fuck in?
+
 - ~~_Light Shells_~~
+
+Written about this below. Kind of underwhelming, even though the idea of the players _adding light_ to the environment has an appeal. Player-controlled light is kind of absent thus far. Particle trails?
+
 - ~~_Shadows Only_~~
+
+Written about this below. Quite beautiful. Works as an aesthetic experience. I like the idea of asking what the shadow of music is etc.?
+
 - ~~_Day and Night_~~
+
+As a base concept it obviously works. Underwhelming on its own, but it may be that it fits into some other ideas.
+
 - ~~_Walk into the light_~~
+
+This works surprisingly effectively, worth expanding into something fuller. Can do a better job of modelling the tunnel I assume. Integrating it into the main play is important I think for the contrast effect? Otherwise it doesn't make as much sense... if the tank's already dead at the beginning?
+
 - ~~_Headlights_~~
+
+Useful basic function, it works, may get used in _Silent Hill_. First person probably more interesting. Scary shadows.
+
 - ~~_Hyperfunctional Lighting_~~
+
+Surprisingly failed given this seemed one of the most theoretically sound ideas I'd had? May be that I should approach this again a couple of times?
+
+---
 
 # Design journal
 
