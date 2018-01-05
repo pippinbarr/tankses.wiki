@@ -578,3 +578,18 @@ I'm less certain about asking teams to make multiple prototypes? But it seems li
 __Okay__
 
 I'm going to go write some design shit in the design shit area.
+
+
+# 2018-01-05 16:38, in which, at the end of a long day, I reflect a bit on the work done in relation to overall process and The Method
+
+Today was a productive day both in terms of doing some actual design thinking (I wrote a pretty enormous entry in the LIGHT journal about design considerations and used it to generate some potential experimental forms and design concepts) and in terms of actual experimentation in the engine itself (I create four new scenes for thinking about Light, including a relatively sophisticated Vampire Tank implementation I felt proud of myself for building).
+
+Process-wise today was interesting in both those vectors...
+
+__Designing__. After a slow start I'm getting better at thinking about actual design for the project. A lot of that has been setting myself free from technocentric thinking about just _this_ engine and just _this_ technology and just _this_ template game. Allowing myself to alter that game or not care about the game itself at all, but rather viewing all its pieces as things that can be reconfigured into new experience has been really refreshing. It means that plenty of the things I'm producing don't resemble TANKS! in a straightforward way (tanks shooting each other) but they're made of the same general stuff, and I think that's genuinely interesting. Along with that, doing a semi-formal enumeration of light-in-Unity and light-in-TANKS! and the structure-of-TANKS! was very generative for potential interventions and designs. It allowed me to think in metaphor in pop-cultural reference in technical approaches and so on. It helped.
+
+__Prototyping__. This is perhaps literally one of the first times a project has revolved so much around semi-free form prototyping as a way of thinking. My normal process has been very much to conceptualise the project pretty thoroughly and then to code it, with design changes naturally occurring as idea meets technology. Here the process definitively involves more "open ended" conversations with the technology where I'm trying to implement a piece of an idea or even just to apply a specific technical effect to the base game to see whether it sparks any thoughts. It feels conversational in a scarier way - I'm not always in control, it doesn't always tell me things I want to hear, it bores me or disappoints me frequently. Feels like I'm learning a lot from this process.
+
+Overall the project feels like it's finding its feet, which is a huge relief after several days of feeling quite defeated by it. I've freed my mind a lot more in terms of design possibilities while still maintaining what I think is a good level of "conversation with materials" thinking - where the materials are a combination of TANKS!'s literal materials (models, lighting, etc.), TANKS!'s rules (as represented by scripts) and then also Unity's technical materials in the context of Light specifically.
+
+But boy oh boy. This has been _intense_ right? Quite a ride. Tomorrow I need to write a new MANIFESTO as I think things may have changed a bit since the first one.
