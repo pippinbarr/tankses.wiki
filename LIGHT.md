@@ -12,6 +12,7 @@ This is a design journal/working space for games in __TANKS!ES: Light__. The ide
 
 ## To do
 
+- _Do Not Go Gentle_
 - _Refractions_
 - _Silent Hill_
 - _A Little Privacy Please_
@@ -167,3 +168,32 @@ __Shooting: As "applying"__. You can thinking shooting a projectile as applying 
 __Evaluation__. The other key bit of TANKS! is about evaluating the current state of play (and applying the knowledge to your MOVE and SHOOT verbs). Light clearly plays into that evaluation given that it determines what you see and thus the meaning of the situation as you perceive it. Somehow my mind is latching onto this less immediately, perhaps just because it's not an active verb particularly.
 
 Okay I'm exhausted at this point and I've made vast progress with this document. Time to make some stuff.
+
+
+# 2018-01-06 16:27, Do not go gentle into that good night
+
+```
+Do not go gentle into that good night,
+Old age should burn and rave at close of day;
+Rage, rage against the dying of the light.
+
+Though wise men at their end know dark is right,
+Because their words had forked no lightning they
+Do not go gentle into that good night.
+
+Good men, the last wave by, crying how bright
+Their frail deeds might have danced in a green bay,
+Rage, rage against the dying of the light.
+
+Wild men who caught and sang the sun in flight,
+And learn, too late, they grieved it on its way,
+Do not go gentle into that good night.
+
+Grave men, near death, who see with blinding sight
+Blind eyes could blaze like meteors and be gay,
+Rage, rage against the dying of the light.
+```
+
+- Dylan Thomas
+
+A game that is just that poem being recited as the scene retreats to total blackness, as the tanks play on try to kill each other to the end? Interstitials? Subtitles? Read aloud? A computer voice? A lightning strike on lightning? Nah. But think about some visual approach to the gradual diminishing and extinguishing of all light in the scene. Sound? Think about it.
