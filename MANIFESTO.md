@@ -20,3 +20,38 @@ __Manifesto 00__
 11. Using the _TANKS!_ tutorial game is another way of specifically talking to _Unity itself_ because the tutorial was literally made by _Unity-the-company_ to teach _Unity-the-software_.
 12. Using the _TANKS!_ tutorial game is also a way of talking about game design in a specific way because it represents a kind of _Ur game_: two entities shooting each other in a delineated space. See: Atari _Combat_. See: _Spacewar!_. See: every shooting game ever. "_Unity, we need to talk about all this violence._"
 13. "_I'm listening._"
+
+
+# 2018-01-06 16:30, in which Manifesto 01 and Manifesto 02
+
+In the last days I've managed to actually get a little bit of traction on the design and practical side of this project, so it's worth trying to write another manifesto. I'm not going to try to make it the same as the previous or the same form, I'll write it from scratch as I think that'll be more interesting?
+
+__Manifesto 01__
+
+0. One tank shoots the other tank
+1. The other tank shoots the other tank
+2. The last tank shoots the first tank
+3. On and on, on and on
+4. Unity's good at tanks shooting tanks, very good, we're impressed
+5. 'Unity' implies a game as a monolithic block but we need to delicately chisel it into its constituent piece to be able to talk about what the block is made of
+6. We need to get hold of the materials of production and talk about them until our voices are hoarse
+7. Because then we'll know something?
+8. To understand game design you can't read and write rules, you need to understand it in situ and that understanding can be driven by thinking about it as a conversation with materials
+9. this manifesto sucks, don't listen to it
+
+Okay it's genuinely hard to write these. I think I got carried away with it being poetry and forgot the manifesto is meant to help me crystalise what I'm actually doing.
+
+__Manifesto 02__
+
+0. I'm trying to understand game design through practice as opposed to the formulation of 'rules' and 'lenses' and 'patterns' from experts
+1. I'm framing game design as a "conversation with materials" (Schön) because it gives the idea of 'materials' and the idea of 'conversation'
+2. The 'materials' refers to all the elements of games we work with in creating them (because they all relate to game design), you can think in terms of MDA or some other framework if you want, but broadly speaking it's the technology, the mechanics, the aesthetics, the systems, the narrative, and everything else.
+3. The 'conversation' gives us a specific metaphor for process, and in particular the idea of push and pull and of interaction with the materials themselves
+4. The central material of inquiry (and conversation) for this is Unity
+5. Here Unity means: the engine as a whole, the company (to some extent), the TANKS! tutorial they have produced to demonstrate their engine, the specific elements of the engine down to check boxes and sliders (this is at least slightly funny in the sense that 'Unity' is actually this profusion of disparate elements)
+6. I want to talk to all these materials to make games and in the process of making those games I want to think about what those games are made of, why they are they way they are, how they correspond to and respond to the elements of Unity that are their materials
+7. The documentation of these conversations will be a kind of living imagine of design as a conversation with materials
+8. The games themselves will hopefully at some level also maintain evidence of or allusions to those conversations for the players
+9. Nobody is going to read this documentation and that's okay
+
+That one's pretty flat but it's at least a bit accurate? Manifesto 00 still feels the most emotionally true after all that. Huh.
