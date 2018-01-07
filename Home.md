@@ -4,4 +4,4 @@
 
 ## Specific design documentation
 - [[LIGHT]]
-
+- [[CAMERA]]
