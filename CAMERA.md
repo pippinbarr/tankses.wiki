@@ -8,12 +8,14 @@
 ## To do
 
 - _Implement an AI_ (https://unity3d.com/learn/tutorials/topics/navigation/intro-and-session-goals)
-- _Director's Cut_ (switching aesthetically between cameras while some else/AI plays the game)
-- _Surveillance_
-- _Out of frame_
+- _Director's Cut_ (switching aesthetically between cameras while some else/AI plays the game)- _Out of frame_
 - _Camera shells_
 
 ## Tried
+
+- ~~_Surveillance_~~
+
+Very obvious after doing the split screen in the sense that it's just a bunch of cameras (16) in the scene which map to specific locations in the viewport so that they form the traditional array. It would probably be nice to put some kind of filter over them for the CCTV experience? There are lots of aesthetic connotations to play with. There's the question of whether the cameras themselves should be visible in the scene? There's the question of what "more" you should do. But certainly the experience itself was pleasing as per the commit: seeing yourself passing from one camera to another, or seeing yourself in multiple cameras at the same time. Studying the wider angle, more distant cameras to find yourself as a little dot was satisfying too. It's obviously a pretty different game - not very playable, but somehow quite evocative of all the obvious ideas about surveillance, being watch, being suspected of bad behaviour (well you are firing rockets all over the place!)
 
 - ~~_Split screen first person_~~
 

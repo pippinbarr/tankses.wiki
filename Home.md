@@ -5,3 +5,4 @@
 ## Specific design documentation
 - [[LIGHT]]
 - [[CAMERA]]
+- [[SOUND]]
