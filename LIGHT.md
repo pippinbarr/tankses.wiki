@@ -12,7 +12,6 @@ This is a design journal/working space for games in __TANKS!ES: Light__. The ide
 
 ## To do
 
-- _Do Not Go Gentle_
 - _Refractions_
 - _Silent Hill_
 - _A Little Privacy Please_
@@ -21,6 +20,14 @@ This is a design journal/working space for games in __TANKS!ES: Light__. The ide
 - _The Lion Tamer_
 
 ## Tried
+
+- ~~_Do Not Go Gentle_~~
+
+Basic version in which you have the text overlaid on the scene (in black arial for now). The light dims with each progressive line. Staccato, with lines every 5 seconds for the moment. May be better for the light to Lerp down rather than jump. There's something here in terms of the feeling of dimness against the power of the poem. The tanks need to have more of a relationship to it. Feels like they could move slower with the dying of the light? A feeling of loss of power? Which the player might then rage against and shoot their gun against?
+
+- ~~_Strobe_~~
+
+There's something pleasingly uncanny involved in the movement of the shadows in this piece (directional rotation is randomly altered each flash). Wonder if this combined with a fog would start to get somewhere interesting? (Also by the way wondering about Fog in first person with coloured fog? But you can only have a single colour fog right? But even then it could be interesting - more interest? In FP?)
 
 - ~~_The Fog of War_~~
 
