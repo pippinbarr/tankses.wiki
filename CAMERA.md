@@ -7,9 +7,13 @@
 
 ## To do
 
-- _Implement an AI_ (https://unity3d.com/learn/tutorials/topics/navigation/intro-and-session-goals)
 - _Director's Cut_ (switching aesthetically between cameras while some else/AI plays the game)- _Out of frame_
-- _Camera shells_
+- _Camera shells_ (you move by firing yourself (camera) through the air to land somewhere else, unclear what combat is?)
+- _My life as a shell_ (you are a shell with no control, start in darkness (or perhaps see a circle of light (the end of the barrel) then get fired out of it at some point by an AI tank you're associated with, then explode and are gone)
+- _Selfie Stick_ (unclear, but a funny camera angle? Navigation by selfie?)
+- _Two in a tank_ (split screen two player from inside a tank, one can steer, one can see through a slit as per real tank)
+- _War photographer_ (running around AI game taking pictures to document the horrors of war)
+- _Collateral damage_ (First person inside a house, maybe can't leave? Tanks maybe target you or your house?)
 
 ## Tried
 
