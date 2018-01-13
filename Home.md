@@ -6,3 +6,4 @@
 - [[LIGHT]]
 - [[CAMERA]]
 - [[SOUND]]
+- [[3D OBJECTS]]
