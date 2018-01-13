@@ -593,3 +593,43 @@ __Prototyping__. This is perhaps literally one of the first times a project has 
 Overall the project feels like it's finding its feet, which is a huge relief after several days of feeling quite defeated by it. I've freed my mind a lot more in terms of design possibilities while still maintaining what I think is a good level of "conversation with materials" thinking - where the materials are a combination of TANKS!'s literal materials (models, lighting, etc.), TANKS!'s rules (as represented by scripts) and then also Unity's technical materials in the context of Light specifically.
 
 But boy oh boy. This has been _intense_ right? Quite a ride. Tomorrow I need to write a new MANIFESTO as I think things may have changed a bit since the first one.
+
+
+
+## 2018-01-13 14:28, in which I reflect on the current state of the project after having performed many more experiments and integrated an AI
+
+A lot has happened in the project since 5th when I wrote the last entry. Notably I taught the first session of CART415, I implemented an AI, and I added multiple experiments (No Light, Vampire Tank, Split Screen, Surveillance, Strobe, Do Not Go Gentle).
+
+I'll try to split this into a few sections as I gather my thoughts.
+
+__Implementing an AI__
+
+I followed Unity's [Pluggable AI Tutorial](https://unity3d.com/learn/tutorials/topics/navigation/intro-and-session-goals?playlist=17105) which leverages the existing Tanks base code in order to add simple AI agents to the project. So there's now a patrol-and-chase tank and a weirder (shittier?) patrol-and-scan tank. They're nothing to write home about per se but: a) I did learn quite a lot about ScriptableObjects and a component-based AI from following the tutorial, and b) the AI is, I think, _good enough_ to serve as an agent in the world of the game for any variations/ideas that involve needing non-player-controlled tanks - it frees the player to take up other roles in the world, potentially.
+
+The feeling of being in the world of the game (as a tank for now) with other tanks doing their own thing is good. Totally turns it into a dynamic-feeling thing to experience and re-activates the ways in which it is a "good game" when you're running the scene on your own, rather than playing the two tanks yourself and thus feeling bored.
+
+__Teaching CART 415__
+
+The first session of the course went well and I think the students are going to enjoy the ideas being the project and do good work. The nature of this project leads me to think that I'll probably be best off spending my personal lecture-time discussing what I'm doing with TANKS!ES and how, rather than focusing too much on either theory or more abstract presentations of the Unity engine. This gives context to both those things. A bit of theory and external interest is key of course, but the main part of the educational nature of this has to be able grappling with the real technology and its relationship to design. Conversation with materials. Which I should talk about this coming week.
+
+We've got three weeks to work on lights and camera for the course, so I'm looking forward to that process.
+
+__New work__
+
+I've made a few more experiments that were pleasing. Vampire Tank was especially powerful for me because it involved a coding "challenge" that extended my engagement with Unity a bit further than usual (raycasting from multiple points on a tank to determine if it's in the light or not). It works pretty damn well and feels like it'll open up a couple of possibilities.
+
+Generally speaking a very nice outcome of the project continues to be that I find I'm able to work with the materials of Unity fairly fluidly, while remaining kind of in a learner's state. So a good balance still between being surprised by the material and being able to still shape it in directions I think are valuable.
+
+__Git__
+
+So far so good with git. I experienced a rebase today when I rebased the AI tutorial into the master. In retrospect it may have been better to just merge so that I could cherry-pick the commit, but I became worried the merge would be ugly. Maybe it would have been? Just don't know. The consequence is I'm not 100% sure how beautifully I can integrate the AI into the currently-existing experimental branches.
+
+__Actual releasable versions of games?__
+
+Something I haven't done at all is begin working on an actual release candidate of any variation - it's been pure experimentation. So I'll have to encounter that at some point. I definitely have experiments that point to what I think will be worthwhile release games, so I guess I just push on that some time. I have some concern that _polish_ will trip me up some how. As always, need to try to balance polish versus just-getting-it-done. With the greater weight placed on the latter.
+
+__In the end...__
+
+It continues to go quite well. Definitely don't have a shortage of ideas for experiments, and I feel like a healthy number of the experiments point toward worthwhile releasable games. It still feels like this is a project that could eat the entire year (if we're talking about all the series of TANKS!ES games), but there's a real pleasure to be had in this form of experimentation and development of ideas so closely between me and the affordances of the engine.
+
+I should probably write another blog post where I just reframe the overall project again? I'm thinking also just in terms of posting something to the TAG website.
