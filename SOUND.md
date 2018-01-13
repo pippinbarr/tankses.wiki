@@ -8,6 +8,7 @@
 ## To do
 
 - _Voice over_
+- _Closed captions_ (maybe spatially located at sound generator, maybe not)
 
 ## Tried
 
