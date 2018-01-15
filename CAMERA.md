@@ -7,7 +7,8 @@
 
 ## To do
 
-- _Director's Cut_ (switching aesthetically between cameras while some else/AI plays the game)- _Out of frame_
+- _Director's Cut_ (switching aesthetically between cameras while some else/AI plays the game)
+- _Out of frame_
 - _Camera shells_ (you move by firing yourself (camera) through the air to land somewhere else, unclear what combat is?)
 - _My life as a shell_ (you are a shell with no control, start in darkness (or perhaps see a circle of light (the end of the barrel) then get fired out of it at some point by an AI tank you're associated with, then explode and are gone)
 - _Selfie Stick_ (unclear, but a funny camera angle? Navigation by selfie?)
