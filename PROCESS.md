@@ -633,3 +633,40 @@ __In the end...__
 It continues to go quite well. Definitely don't have a shortage of ideas for experiments, and I feel like a healthy number of the experiments point toward worthwhile releasable games. It still feels like this is a project that could eat the entire year (if we're talking about all the series of TANKS!ES games), but there's a real pleasure to be had in this form of experimentation and development of ideas so closely between me and the affordances of the engine.
 
 I should probably write another blog post where I just reframe the overall project again? I'm thinking also just in terms of posting something to the TAG website.
+
+
+## 2018-01-17 16:33, in which we think about the emotional cost of the method, git+unity problems, and how to keep moving during the semester
+
+__Git + Unity__
+
+One thing that had me down recently was noticing during presenting stuff to class on Monday that a) the AI tanks were sliding the hell around and b) the particle effects were busted. Fortunately I now understand (kind of) both these things:
+
+a) I turned off "kinematic" on the AI tanks's rigidbodies because they weren't responding to the physics of shells. BUT it turns out that NavMeshAgents kind of need to be kinematic because otherwise you end up with a conflict between the agent and the physics. It's probably fixable with some coding that involves switching things on and off, but for now I'm going with keeping the agent part working properly.
+
+b) The particles weren't broken by me. It turns out if that sometimes when I switch branches (like from master to experiments-light) it breaks something in the assets and causes the particles not to display correctly (guessing the material gets broken somehow, but it's not visible in the editor). If you reimport all the assets on branch switch manually (rather than the automatic refresh that Unity does when it detects the change) then the particles work fine again.
+
+Now that's some pretty boring-ass writing, but it's been a preoccupation for the last couple of days, a genuine source of woe - particularly in relation to continuing experimenting because it felt like if I didn't have the base game working properly I couldn't call the experiment legitimate.
+
+__Non-physics AI?__
+
+On that front, I _am_ a little concerned that the AI units not being affected by physics is in a way incompatible with the project. To the extent that the base tutorial is being taken as the key _material_ I'm manipulating/changing, it seems like the tanks should all behave consistently with the core tutorial's understanding of them. But that's not "possible" with navmeshagent, so I either have to suck it up or figure out the workaround.
+
+(Also I'm feeling irritated by the game manager in the context of AI - it demands single player with multiple AIs at the moment so that needs fixing.)
+
+(Also my fucking h key is repeating sometimes now. Pretty uncommon, but it's real.)
+
+__Emotional costs__
+
+Every project has its highs and lows but this one has felt particularly charged somehow. I think it's a combination of the scale (it's big, it feels like it could occupy me for a year sometimes), the technical challenge (I'm not bad with Unity and I'm more than capable of learning what needs learning, but it's a major workload that I don't have when working in Phaser for instance), and the conceptual challenge (I'm perpetually a little uneasy that I haven't settled on a strong conceptual position for the project, though perhaps the project itself is about finding that conceptual position?). Anyway, all that means that I'm spending more time than I'd like feeling concerned. And The Method is part of that - the drive to do a Really Good Job™ of this like a show-pony.
+
+__Time__
+
+I'm teaching two courses this semester and at least during the high-intensity opening to the semester I haven't found as much time as I'd like to carry out further Unity experiments and thus keep up a reasonable pace of work. I think it's fine if I reach the end of the semester only having generated experimental work and not releasing anything, but at a certain point my self-worth is going to start diving if I don't release something.
+
+Maybe the Game Jam will help?
+
+__When will it be ready?__
+
+I keep returning to the general question of when, for instance, TANKS!ES: Light would actually be considered done. When can I release something like that? This loops back to the conceptual position. How much exploration of light is enough?
+
+I don't know.
