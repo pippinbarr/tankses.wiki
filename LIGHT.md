@@ -6,6 +6,9 @@ This is a design journal/working space for games in __TANKS!ES: Light__. The ide
 
 # Actual games to develop
 
+- _Drive Into the Light_
+- _Shadows Only_
+
 ---
 
 # Experiments
