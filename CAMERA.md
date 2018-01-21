@@ -18,6 +18,12 @@
 - _Recording_ (Investigate the ability to record and play back video, or even simulation?)
 - _Crime-watch_ (Define certain behaviours as illegal, player can report on tanks that break the rules - a form of surveillance)
 - _La Jetée_ (can the game be presented as a series of stills?)
+- _Don't Clear_ (just don't do it, man)
+- _Shell cuts_ (camera cuts to aim back along the vector of the last fired shell?)
+- _World space camera display?_
+- _Dynamic skybox?_ (possible to create my own weird thing?)
+- _Remember the dead_ (add cameras that display the view of every tank that's died?)
+
 
 
 
