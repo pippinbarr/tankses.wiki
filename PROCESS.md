@@ -670,3 +670,18 @@ __When will it be ready?__
 I keep returning to the general question of when, for instance, TANKS!ES: Light would actually be considered done. When can I release something like that? This loops back to the conceptual position. How much exploration of light is enough?
 
 I don't know.
+
+
+## 2018-01-21 17:05, in which I keep struggling to maintain my connection to this project in the face of other commitments
+
+One thing I can say about this documentation process is that it's incredibly helpful in terms of being able to commit a small amount of time to reengage conceptually/intellectually with the project without having to deep-dive into implementation details and the terrors of code and the Unity editor. The last many days have been such that it's been borderline impossible to carve out enough time to really sit with the editor and implement more of my experiments. In the absence of that, it's important to still make an effort to think about and grapple with the different levels of the project, though, and so that's where writing can come to the rescue a bit.
+
+__On the other hand__ you might also accuse me of using this practice of writing constantly as a kind of avoidance strategy? Like, maybe if I wrote a little less I might make a little more? It's possible, gentle reader, I don't know the answer to that one.
+
+__The base game__ feels fairly solid now, for the record. I've fixed the trouble with particles and with the AI tanks not being affects by physics. The former was just a weird asset importing issue combined with Source Tree I think, the latter seems to have been repaired by closer attention to the physics parameters on the AI rigidbodies and disabling the kinematic flag. This does mean that I've returned to a sense that I have a solid version of the game underneath the experimentation, and that includes the AI, so that's kind of a big relief to be honest - there was an existential gulf opening beneath me as I contemplated the feeling of not even having the _tutorial_ under control.
+
+There's nothing much more to say or do except to __keep having ideas__ in the various categories (but perhaps especially Light, Camera and Sound, since they're the most pertinent to my teaching as well), to __keep implementing__ small technical tests of those ideas, and eventually to find my way toward the idea of a "releasable" version of an idea so I can grapple a bit more deeply with what needs doing when I transition to that level. For example I'm a bit unsure about all the UI stuff - do I want the "Player 1 wins" stuff in there at all? Points tracking? Or is it better to strip that back in favour of never ending war that resets as soon as it's done? That's easily accomplished with some minor script changes...
+
+Though making a comprehensive decision like that about _all_ the variations might be against the spirit of the project - that UI and those design decisions around victory and rounds and so on are part of the nature of the underlying game that should be addressed in variation individually?
+
+Anyway, the thing to do more than anything is to keep having ideas and to keep fooling around in the editor I think. And so I will. Might need to go and tidy the existing experimental branches so they actually work properly again in terms of the improved approach to AI. I'll do that now.
