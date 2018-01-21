@@ -9,6 +9,13 @@
 
 - _Voice over_
 - _Closed captions_ (maybe spatially located at sound generator, maybe not)
+- _Echo location_ (send out a pulse that is a ray, get back a sound based on length of the ray)
+- _3D sound_ (e.g. just hearing the enemy tanks, not seeing them)
+- _Music maker_ (e.g. shooting adds a tone/something to a simple sequencer)
+- _John Cage + Tanks?_ (e.g. Tanks as a random music making instrument, the instrumented Tanks? Objects they can't see and bump into? Triggers they play?)
+- _Microphone input_ (get it, use it)
+- _Karaoke_ (sing-a-long with lyrics at the bottom?)
+- _Computer voice_ (get it working? accessibility? screen reader?)
 
 ## Tried
 
