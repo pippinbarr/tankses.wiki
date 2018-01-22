@@ -685,3 +685,16 @@ There's nothing much more to say or do except to __keep having ideas__ in the va
 Though making a comprehensive decision like that about _all_ the variations might be against the spirit of the project - that UI and those design decisions around victory and rounds and so on are part of the nature of the underlying game that should be addressed in variation individually?
 
 Anyway, the thing to do more than anything is to keep having ideas and to keep fooling around in the editor I think. And so I will. Might need to go and tidy the existing experimental branches so they actually work properly again in terms of the improved approach to AI. I'll do that now.
+
+
+## 2018-01-22 11:43, in which I think briefly about conflicts between commit message/description information and journal information
+
+Just wanted to make a note here that I felt a definite confusion about where I'm writing my thoughts about different experiments as I make them. By default I started writing my considerations of a specific experimental effect in the commit description, but as I did so I started thinking about a future version of me who might want to read those thoughts and then how inaccessible they actually are in the GitHub UI. In fact those sorts of more philosophical/design meditations are better placed in the specific design journals? Collated and thus able to more straightforwardly be related to one another?
+
+But if so then what goes into the commit? A more pithy thought about the specifics of implementation?
+
+I suspect a major element here is simply that because my objective is _technical experimentation_ in the first place, it's overkill to write design notes in the commits because I need those notes to be more formally registered as part of the design documentation itself. Whereas in something like Sibilant I used those commit notes to think quite specifically about technical impacts on specific design decisions, and then wrote further about them later on?
+
+At any rate, this disjunction between commit messages and process journals is quite a tricky issue. Really need to think forward, to a certain extent, to how they commit messages might be _used_ in the future - they're more functional for that? Whereas the journals are really important _during_ the process for collating design thinking and decision making for practical use by my as designer?
+
+I should also, while I'm thinking about this, write a new Conversation With Materials entry here to report on "progress"...
