@@ -18,8 +18,6 @@
 - _Recording_ (Investigate the ability to record and play back video, or even simulation?)
 - _Crime-watch_ (Define certain behaviours as illegal, player can report on tanks that break the rules - a form of surveillance)
 - _La Jetée_ (can the game be presented as a series of stills?)
-- _Don't Clear_ (just don't do it, man)
-- _Shell cuts_ (camera cuts to aim back along the vector of the last fired shell?)
 - _World space camera display?_
 - _Dynamic skybox?_ (possible to create my own weird thing?)
 - _Remember the dead_ (add cameras that display the view of every tank that's died?)
@@ -28,6 +26,14 @@
 
 
 ## Tried
+
+- ~~_Don't Clear_~~ (just don't do it, man)
+
+As I wrote in the commit message, this does lead to quite beautiful effects. It has a relationship to Julian Oliver's work with the Quake engine and not clearing to create a kind of painting relationship. I find that the Tanks! version of it is more immediate because you're actively trying to decipher the action/nature of the space. As much as I tried that, though, I have to admit there were plenty of times where I just didn't really understand the situation being represented whatsoever, which was kind of pleasant? It looks pretty incredible. It's a bit of a throw-away gesture in its simplicity (but so was Ghost Pong), but it yields surprising depth, I think, in terms of ideas about physics, clarity, artistic representation, etc...
+
+- ~~_Shell cuts_~~ (camera cuts to aim back along the vector of the last fired shell?)
+
+I've only got a very basic version of this working (after significant confusion about how to figure out the 'reverse angle' bit of it - got there eventually by just using Euler angles and subtracting 180 from y). I also only have a single-player approach right now, so that you just drive around a set the camera to constantly face you. I quite like the sense of vanity that it invokes - the tank perpetually "seeing how it looks" in different settings? That idea of posing is quite nice, and it's emphasised by having control of the camera which is normally so austere and removed OR is just literally your eyes. Moving a camera _as a camera_ is a real act of power as a player I think?
 
 - ~~_Surveillance_~~
 
