@@ -698,3 +698,43 @@ I suspect a major element here is simply that because my objective is _technical
 At any rate, this disjunction between commit messages and process journals is quite a tricky issue. Really need to think forward, to a certain extent, to how they commit messages might be _used_ in the future - they're more functional for that? Whereas the journals are really important _during_ the process for collating design thinking and decision making for practical use by my as designer?
 
 I should also, while I'm thinking about this, write a new Conversation With Materials entry here to report on "progress"...
+
+
+## 2018-01-24 14:31, in which I want to talk about what I'm talking about
+
+I did some good notebook work in Odessa this morning. I'll probably try to photograph and integrate them int... I should just do that now. Okay, much later here we go:
+
+![](images/2018-01-24-tanks-1.JPG)  
+![](images/2018-01-24-tanks-2.JPG)  
+![](images/2018-01-24-tanks-3.JPG)  
+![](images/2018-01-24-tanks-4.JPG)  
+![](images/2018-01-24-tanks-5.JPG)  
+![](images/2018-01-24-tanks-6.JPG)  
+![](images/2018-01-24-tanks-7.JPG)  
+![](images/2018-01-24-tanks-8.JPG)  
+![](images/2018-01-24-tanks-9.JPG)  
+![](images/2018-01-24-tanks-10.JPG)  
+
+Those notebook images actually fit pretty well with what I was going to write about here anyway, which is actually the important "realisation" I noted down in one of the images:
+
+> __To have a conversation with materials, you need something to talk about.__
+
+I've been enjoying that idea of Schön's conversation with materials and trying to tell myself that's what I've been doing with the materials of Unity, specifically the ontological categories of existence represented by GameObjects, but a huge part of the struggle I've been having is that we didn't actually have a topic of conversation. As such, all my design approaches were kind of like abortive one-liners at a bar or something, or "you make me think of X" kinds of things. There wasn't a lot of substance or consistency to what I was addressing with any given experiment/design.
+
+In a lot of ways it's like the manifesto problem in a specific case. A manifesto can't be entirely about the idea that you're going to address the technology in a specific way, you also need something you're investigating _with_ that technology. A game can't be purely about technology, and the idea of the subject of conversation just being "Tanks!" is too vague and broad, akin to saying "tell me about yourself" as a conversation starter. Awkward.
+
+All of which is to say that I already wrote in Manifesto 00: "_Unity, we need to talk about all this violence._". Tanks! is a perfect foil/vehicle for a conversation about a specific kind of violence in videogames - that kind of negligent, casual, cartoonish, functional, "abstract" violence that we're meant to just accept. It's a beautiful example of it, well designed, simple, attractive. It's implemented with a specific tool, Unity, which I'm claiming has specific "ontologically categorised materials" (GameObjects), which can be queried and worked with in the context of violence.
+
+And really it's quite probable that what I really want to have a conversation about is how _problematic_ the violence is. I want to be making work that interrogates or otherwise brings to the surface violence. Obviously while avoiding making stupid shit.
+
+But anyway the point here is that that gives me some much more active parameters to work with. So that for example _A Lack of Clarity_ (which is what I'm calling _Don't Clear_ now) uses the fact that the "Clear Flags > Don't Clear" option leads to a beautiful but entirely illegible experience of the game. Even if you can enact the violence it's representation is destroyed and strange. (And the fact that I now have this structure aids in questions like whether I should even have the UI displaying the rounds, whether I should even enable the death of the tanks in the first place in that context? I can see answers to those even now.) Something like _Vampire Tank_ clearly makes a lot less sense - Nosferatu Tank is a fun and interesting idea, but it's not at all clear what that has to do with a conversation about violence unless I can make an argument. _Dancing in the Moonlight_ does make sense in that it recasts the game as being about motion, through a (tenuous?) connection of the spotlight as an indicator of performance on a stage. And so on, I can write the actual design insights elsewhere.
+
+As I write all that I think that I think it's a pretty big deal. It gives me a solid way to determine what makes sense to go in. It relieves me of tech-for-tech's-sake ideas with no grounding. It allows for simplistic games like _A Lack of Clarity_ because they're positioned the right way.
+
+Makes me wonder about titles though. If I call it "TANKS!ES: Light" then there's no real indication there that this is about querying violence. Will need to think about that in terms of the overall messaging?
+
+Okay so that's really what I wanted to get off my chest. I think I'm ready to return to the battleground of actually doing design (including some of the ideas in the notebook).
+
+Last query/concern: will I miss out on "good" games about violence because they don't fit the ontology-based conversation? Is the violence idea overly dominant and so the idea of the series being based on the ontology is weakened? These are difficult questions that I do not know the answer to right now. Hope my entire argument doesn't fall apart eh!
+
+Better stop writing before it does.
