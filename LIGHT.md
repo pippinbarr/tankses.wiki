@@ -7,7 +7,7 @@ This is a design journal/working space for games in __TANKS!ES: Light__. The ide
 # Actual games to develop
 
 - _Drive Into the Light_
-- _Shadows Only_
+- _Shadows Only_ (Shadows can't harm each other?)
 
 ---
 
@@ -15,12 +15,13 @@ This is a design journal/working space for games in __TANKS!ES: Light__. The ide
 
 ## To do
 
-- _Refractions_
-- _Silent Hill_
-- _A Little Privacy Please_
-- _Dancing the Moonlight_
-- _In Memoriam_
-- _The Lion Tamer_
+- _Refractions_ (Could be a way of distorting play if it's viewed through water, maybe the tanks float upward in the water and eventually stop working?)
+- _Silent Hill_ (Not sure this makes sense anymore)
+- _A Little Privacy Please_ (This one probably makes sense? Pretty borderline in terms of connection to Light though?)
+- _Dancing the Moonlight_ (This one makes sense to me)
+- _In Memoriam_ (What is this?)
+- _The Lion Tamer_ (I don't know if this makes sense)
+- _The Fog of War_ (Redo this with the idea of either increasing fog or just totally illegible scene)
 
 ## Tried
 
@@ -207,3 +208,49 @@ Rage, rage against the dying of the light.
 - Dylan Thomas
 
 A game that is just that poem being recited as the scene retreats to total blackness, as the tanks play on try to kill each other to the end? Interstitials? Subtitles? Read aloud? A computer voice? A lightning strike on lightning? Nah. But think about some visual approach to the gradual diminishing and extinguishing of all light in the scene. Sound? Think about it.
+
+---
+
+## 2018-01-25 12:17, In which I rethink Light in light of the new manifesto/direction
+
+Been a long time since I wrote anything here. I want to revisit the question of Light now that I'm trying to think about a specific "topic of conversation" with Unity (about detuning/turning away from violence).
+
+So the discussion with/via the material of Light is kind of: "what can we do about this?" Questions of how to intervene in the experience/trivialisation of violence in a game like Tanks! (and therefore in all games?)
+
+Put this way, it seems like the biggest thing that Light can do in this situation revolves around making it impossible/difficult for the tanks to _see what they are doing_.
+
+I think there's a weird philosophical question here in terms of whether I want to intervene more heavily that just making it hard to see though?
+
+Or is that enough? And WHAT CAN I CALL A GAME THAT IS TRYING TO DO THIS?
+
+I guess to some extent it isn't really Tanks!es in a weird way?
+
+- De-tanks?
+
+Light is hugely about visibility obviously. Returning to the qualities from above...
+
+- Light as defining space (spotlights you can't drive out of?)
+- Light as defining any visibility (complete darkness, complete brightness, diminishing light)
+- Fog as reduced visibility (complete fog, increasing fog?)
+- Light implies time (by being the sun), so one could make time go very slowly (along with the tanks), one could make time go very fast (so the tanks die of old age?)
+- Reflectivity can emphasise being alone? A tank surrounded by mirrors is very alone?
+- Refraction can make things difficult to see and therefore enact
+- Strobing - slow motion...?
+- Shadow and light defines things spatially - a need to stay in the shadows/in the light... perhaps at risk of exploding? (So the tanks have to look at each other perhaps from the shadows but can't reach without death - basically Vampire tank)
+- Going into the light still makes a lot of sense in terms of a detune (not about preventing violence but about respecting the consequences)
+
+I guess there's a broader question this raises about more abstract relationships to violence? That might be something I need to write about in the main process but
+
+- Disable guns (can't shoot can't kill)
+- Disable damage
+- Disable motion (can't reach can't kill)
+- Make aiming difficult
+- Make motion difficult
+- Make shells behave in a different way, remove shells altogether
+- Make vision difficult or impossible
+- Make vision discouraging
+- Recontextualise what is being done altogether with the same asset base (change the rules)
+
+I guess there's going to be more right, and that last one if very broad indeed since it tends to operate more at a metaphorical level perhaps? (e.g. _Walk into the Light_ leverages this, as would _A Little Privacy_ for example).
+
+A question: is it my objective to _eliminate all violence_? Or is it to _question/problematise violence_? Or ... what?
