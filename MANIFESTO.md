@@ -55,3 +55,27 @@ __Manifesto 02__
 9. Nobody is going to read this documentation and that's okay
 
 That one's pretty flat but it's at least a bit accurate? Manifesto 00 still feels the most emotionally true after all that. Huh.
+
+# 2018-01-24 20:31, in which Manifesto 03
+
+__Manifesto 03__
+
+1. P: "Unity, I think we need to talk about all this violence."
+2. U: "I don't only believe in violence, Pippin... you can make anything out of me..."
+3. P: "That's true, but, you know, the Roguelike tutorial? The Space Shoot? The Survival Shooter? Those tanks?"
+4. U: "Well, I..."
+5. P: "Hey it's fine, I just want to talk about it. Maybe we can talk about alternatives."
+6. U: "Yeah..."
+7. P: "I mean, it's not like violence is baked into the fabric of your reality, right?"
+8. U: "I don't think so...?"
+9. P: "We could take Lights, or Cameras, or Particle Effects, and use them to talk about violence, maybe use them to defuse it, detune it, avoid it, forbid it, reduce it, replace it, ..."
+10. U: "If you want to... I won't stop you..."
+11. P: "Well let's talk about those Tanks, they're kind of the Ur-game right?"
+12. U: "They're pretty great!"
+13. P: "It's a very well made game. We can use that as our conversation piece."
+14. U: "Sure, I love talking about tanks!"
+15. P: "And then we can look at how to shift that most casually violent game away from or around violence with your basic units of ontology? Skew things a bit, reconfigure them, raise questions..."
+16. U: "Well I mean in the end I'm just a tool..."
+17. P: "True enough. But I still want to know what you have to say about all this... let's find out..."
+
+And they did.
