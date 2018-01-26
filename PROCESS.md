@@ -738,3 +738,51 @@ Okay so that's really what I wanted to get off my chest. I think I'm ready to re
 Last query/concern: will I miss out on "good" games about violence because they don't fit the ontology-based conversation? Is the violence idea overly dominant and so the idea of the series being based on the ontology is weakened? These are difficult questions that I do not know the answer to right now. Hope my entire argument doesn't fall apart eh!
 
 Better stop writing before it does.
+
+
+## 2018-01-26 08:59, in which the project trembles on the edge of incoherence yet again
+
+I stopped writing last time and felt pretty okay with things, but since then: less so. The project still feels quite baggy. I did a useful exercise over in the Light document which concerned kind of addressing the abstract level of how you 'converse' about violence with the Unity engine, that meant ideas like
+
+- prevent it
+- obfuscate it
+- remove its valuation and reward
+- turn it into something else
+- make it more troubling
+- omit it
+- repurpose it
+
+"And so on." However, the problem now I think is that the whole thing feels _prudish_? Like the focus very easily slides into a blunt idea like "violence is bad" (which, well, it pretty much is) and the topic becomes more dominant than the conversation itself? An issue with high pressure/profile subject matter like this perhaps? The knee-jerkability of such things?
+
+The fundamental _point_ of this project is the conversation with materials. That is, working with (talking to) Unity's fundamental building blocks as a way of understanding them and their relationship to game design. Or perhaps as a way of making them apparent to the player? For the player's consideration. (Does that all just collapse into gimmicky fourth-wall breaking?)
+
+I mean, something kind of hilarious so far is just how generative the project has been _textually_. I mean, jesus. Not so much game, but a lot of essay. Just crossed 17,000 words for this specific process journal, for example. Project in full would be way over 20,000. To what end? Well it's good to struggle with ideas. And I will allow myself to say that I think the projects I've struggled with conceptually the most have often been important in the end. It reminds me of Jostle Parent in some ways. I really, really struggled with how to do that game and be true to its core - and I think I got there, but it wasn't at all easy during design and development.
+
+As is maybe often the case, the entry point for this project was simple: make games that formally explore the core affordances/ontology of Unity; use the Tanks! tutorial as a "way in" rather than attempting to design brand new games. That got me to the "conversation with materials" which is a powerful metaphor for that kind of process. But then it turned out the conversation felt sterile when it was, in a way, just "talking about the talking itself" to some extent - there was no _reason_ to make specific design moves. Thus the introduction of the "let's talk about violence", which really ends up sliding into "let's talk about how violence is a bad thing", which is a more boring thing to talk about?
+
+So do I need to retreat a step? So that we're at
+
+- I want to think about Unity as a _material_ for videogame making
+- I identify the GameObject menu hierarchy as (one of?) Unity's _ontology(ies)_ and thus as an affordance for proceeding _formally_ (entity by entity)
+- I select a pre-existing game, Tanks!, as a further material(?) to base the investigation on, making the approach about _variation_ rather than working from scratch [This seems unclear]
+- Tanks! is a powerful object in that it represents one kind of _Ur-game_ - two entities in motion attempting to destroy each other with projects - and displays many of the characteristics of "good game design" (accessibility, usability, functionality is its various uses of Unity's material) [Important to note that Tanks! already uses the ontology of Unity in its own way, that has to be acknowledged in this work, and I think I do.] [Note how many words this is. Sign of a lack of clarity I imagine.]
+
+It's at this point in the sequence that my move has been to say
+
+- Tanks! is representative of the _casual violence of games_, and therefore can be seen as a platform for questioning/exploring/problematising/critiquing/resisting that casual violence
+
+That's a way of characterising Tanks!, right? It's one way of saying what it is. Another is to say that it's representative of highly conventional design traditions, conventional design moves, oriented strongly toward usability, accessibility, functionality, fun, and so forth.
+
+__Subject versus Object?__
+
+So I guess one way of saying what the problem is, is that the _ontological examination of Unity_ (object?) is a big idea, and a _critique of casual violence through variations on Tanks!_ (subject?) is also a big idea. I'm currently trying to do both at the same time in some sense, and it could be that the ideas are too big to be collided like this? That it leads to obscurity and confusion both for me personally and for the designs and consequently for a player?
+
+If I were just doing the critique, for instance, I would make variations akin to the drawings from the previous posting in this sequence where it's riffing on ideas for how to intervene in the violence of the game. That would be an appropriate game to call "TANKS!ES" perhaps?
+
+The problem is that the original project is based on the former, the ontological examination. The reason I thought I'd bring in violence is to give something to push against when thinking about the possibilities involved with the ontological entities. I was finding that just working with Light in the abstract led to too much drift in terms of design possibilities, from metaphorical light to banal things like not even having light. Part of this is just how intensely _boring_ Tanks! is as a game... it feels like there's not much to grab onto in terms of generic variation because it sucks?
+
+Perhaps I need to think about a kind of pacifist approach?
+
+Perhaps I need to just make a few things and see what happens?
+
+Oh boy. Let me do that for a while and come back.
